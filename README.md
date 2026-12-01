@@ -1,1 +1,1 @@
-# Sypress-practice
+# Cypress-practice
